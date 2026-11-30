@@ -1,0 +1,10 @@
+URL,COVID,Lung_Opacity,Normal,Viral Pneumonia,All
+https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/#1590858128006-9e640421-6711,2474,0,0,0,2474
+https://eurorad.org,258,0,0,0,258
+https://github.com/armiro/COVID-CXNet,400,0,0,0,400
+https://github.com/ieee8023/covid-chestxray-dataset,182,0,0,0,182
+https://github.com/ml-workgroup/covid-19-image-repository/tree/master/png,183,0,0,0,183
+https://sirm.org/category/senza-categoria/covid-19/,119,0,0,0,119
+https://www.kaggle.com/c/rsna-pneumonia-detection-challenge/data,0,6012,8851,0,14863
+https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia,0,0,1341,1345,2686
+All,3616,6012,10192,1345,21165

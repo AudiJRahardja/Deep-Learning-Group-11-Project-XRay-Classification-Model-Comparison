@@ -1,0 +1,11 @@
+[baseline] ep 1/10 scratch train loss 1.0177 f1 0.5069 | val loss 1.0662 acc 0.5470 f1 0.4065 * (79s)
+[baseline] ep 2/10 scratch train loss 0.8165 f1 0.6070 | val loss 0.7700 acc 0.6957 f1 0.6695 * (18s)
+[baseline] ep 3/10 scratch train loss 0.7319 f1 0.6543 | val loss 0.8317 acc 0.6644 f1 0.6589  (18s)
+[baseline] ep 4/10 scratch train loss 0.6867 f1 0.6781 | val loss 0.6141 acc 0.7506 f1 0.7487 * (18s)
+[baseline] ep 5/10 scratch train loss 0.6007 f1 0.7215 | val loss 0.7777 acc 0.6740 f1 0.6709  (18s)
+[baseline] ep 6/10 scratch train loss 0.5416 f1 0.7527 | val loss 0.7144 acc 0.6967 f1 0.6567  (18s)
+[baseline] ep 7/10 scratch train loss 0.4940 f1 0.7782 | val loss 0.5254 acc 0.7971 f1 0.8188 * (18s)
+[baseline] ep 8/10 scratch train loss 0.4536 f1 0.8023 | val loss 0.4224 acc 0.8341 f1 0.8373 * (18s)
+[baseline] ep 9/10 scratch train loss 0.4226 f1 0.8163 | val loss 0.4178 acc 0.8424 f1 0.8510 * (18s)
+[baseline] ep 10/10 scratch train loss 0.4119 f1 0.8179 | val loss 0.4129 acc 0.8434 f1 0.8548 * (18s)
+[baseline] done in 241s, best val macro F1 0.8548 at epoch 10

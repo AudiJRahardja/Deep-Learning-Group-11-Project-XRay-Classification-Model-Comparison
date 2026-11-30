@@ -1,0 +1,11 @@
+{
+  "model": "mobilenet_v2",
+  "n_batches": 50,
+  "train_s_per_batch": 0.05662811279296875,
+  "val_s_per_batch": 0.07609006823325644,
+  "train_batches_per_epoch": 457,
+  "val_batches_per_epoch": 49,
+  "est_epoch_s": 29.607460889816284,
+  "est_run_s_at_max_epochs": 296.07460889816286,
+  "peak_vram_gb": 1.347579392
+}

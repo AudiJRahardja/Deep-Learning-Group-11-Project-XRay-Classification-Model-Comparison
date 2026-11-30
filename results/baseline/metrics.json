@@ -1,0 +1,75 @@
+{
+  "run": "baseline",
+  "split": "val",
+  "model": "baseline_cnn",
+  "variant": "full",
+  "loss": "weighted_ce",
+  "n_val": 3135,
+  "accuracy": 0.8433811802232855,
+  "macro_f1": 0.8547739353539432,
+  "per_class": {
+    "COVID": {
+      "precision": 0.9051094890510949,
+      "recall": 0.7380952380952381,
+      "f1": 0.8131147540983606,
+      "support": 504
+    },
+    "Lung_Opacity": {
+      "precision": 0.7260397830018083,
+      "recall": 0.8902439024390244,
+      "f1": 0.799800796812749,
+      "support": 902
+    },
+    "Normal": {
+      "precision": 0.9063165365507452,
+      "recall": 0.8357329842931938,
+      "f1": 0.8695948246510045,
+      "support": 1528
+    },
+    "Viral Pneumonia": {
+      "precision": 0.9186602870813397,
+      "recall": 0.9552238805970149,
+      "f1": 0.9365853658536586,
+      "support": 201
+    }
+  },
+  "confusion_matrix": [
+    [
+      372,
+      84,
+      44,
+      4
+    ],
+    [
+      15,
+      803,
+      84,
+      0
+    ],
+    [
+      21,
+      217,
+      1277,
+      13
+    ],
+    [
+      3,
+      2,
+      4,
+      192
+    ]
+  ],
+  "n_params": 389924,
+  "train_time_s": 240.89099979400635,
+  "epochs_run": 10,
+  "best_epoch": 10,
+  "early_stopped": false,
+  "checkpoint_epoch": 10,
+  "inference_ms_per_image_median": 1.2602499991771765,
+  "inference_ms_per_image_mean": 1.276464000075066,
+  "inference_setup": "NVIDIA GeForce RTX 2060, batch 1, AMP=True, GPU preprocessing + forward, median of 100",
+  "overfit_gap_best_epoch": {
+    "train_macro_f1": 0.8178933532074916,
+    "val_macro_f1": 0.8547739353539432
+  }
+}

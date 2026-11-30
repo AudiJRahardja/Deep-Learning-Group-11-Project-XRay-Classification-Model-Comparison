@@ -1,0 +1,11 @@
+{
+  "model": "baseline_cnn",
+  "n_batches": 50,
+  "train_s_per_batch": 0.03677299022674561,
+  "val_s_per_batch": 0.01976708003452846,
+  "train_batches_per_epoch": 457,
+  "val_batches_per_epoch": 49,
+  "est_epoch_s": 17.773843455314637,
+  "est_run_s_at_max_epochs": 177.73843455314636,
+  "peak_vram_gb": 0.691512832
+}

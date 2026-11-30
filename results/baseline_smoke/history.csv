@@ -1,0 +1,2 @@
+epoch,phase,lr_start,train_loss,train_acc,train_macro_f1,val_loss,val_acc,val_macro_f1,epoch_time_s
+1,scratch,0.001,1.3592237830162048,0.384375,0.33368397260306953,1.0513739675283431,0.6640625,0.3318636510706722,94.98517441749573

@@ -1,0 +1,13 @@
+[e2] ep 1/10 head_only train loss 0.6228 f1 0.7091 | val loss 0.5712 acc 0.7742 f1 0.7238 * (61s)
+[e2] ep 2/10 head_only train loss 0.5033 f1 0.7937 | val loss 0.5285 acc 0.7978 f1 0.7582 * (8s)
+D:\Coding\Deep Learning Project X-Ray Classification\src\train.py:72: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scheduler.step()
+[e2] ep 3/10 finetune_all train loss 0.3843 f1 0.8581 | val loss 0.2477 acc 0.9123 f1 0.9107 * (47s)
+[e2] ep 4/10 finetune_all train loss 0.2385 f1 0.9161 | val loss 0.1984 acc 0.9308 f1 0.9329 * (26s)
+[e2] ep 5/10 finetune_all train loss 0.1952 f1 0.9354 | val loss 0.1557 acc 0.9455 f1 0.9507 * (26s)
+[e2] ep 6/10 finetune_all train loss 0.1717 f1 0.9431 | val loss 0.1654 acc 0.9404 f1 0.9451  (26s)
+[e2] ep 7/10 finetune_all train loss 0.1443 f1 0.9525 | val loss 0.1494 acc 0.9455 f1 0.9546 * (26s)
+[e2] ep 8/10 finetune_all train loss 0.1222 f1 0.9615 | val loss 0.1477 acc 0.9496 f1 0.9558 * (26s)
+[e2] ep 9/10 finetune_all train loss 0.1148 f1 0.9640 | val loss 0.1477 acc 0.9470 f1 0.9539  (26s)
+[e2] ep 10/10 finetune_all train loss 0.1039 f1 0.9679 | val loss 0.1421 acc 0.9502 f1 0.9585 * (26s)
+[e2] done in 303s, best val macro F1 0.9585 at epoch 10

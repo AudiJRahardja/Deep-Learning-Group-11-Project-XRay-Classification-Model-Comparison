@@ -1,0 +1,11 @@
+{
+  "model": "efficientnet_b0",
+  "n_batches": 50,
+  "train_s_per_batch": 0.07221845626831054,
+  "val_s_per_batch": 0.09201605952515894,
+  "train_batches_per_epoch": 457,
+  "val_batches_per_epoch": 49,
+  "est_epoch_s": 37.5126214313507,
+  "est_run_s_at_max_epochs": 375.12621431350703,
+  "peak_vram_gb": 1.568766976
+}

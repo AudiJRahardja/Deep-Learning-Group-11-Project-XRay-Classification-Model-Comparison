@@ -1,0 +1,11 @@
+{
+  "model": "densenet121",
+  "n_batches": 50,
+  "train_s_per_batch": 0.14027244091033936,
+  "val_s_per_batch": 0.08435887706523039,
+  "train_batches_per_epoch": 457,
+  "val_batches_per_epoch": 49,
+  "est_epoch_s": 68.23809047222137,
+  "est_run_s_at_max_epochs": 682.3809047222137,
+  "peak_vram_gb": 2.297280512
+}

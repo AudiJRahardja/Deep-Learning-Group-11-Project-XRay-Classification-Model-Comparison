@@ -1,0 +1,17 @@
+{
+  "phash_threshold": 2,
+  "mad_threshold": 10.0,
+  "n_unreadable": 0,
+  "n_candidate_pairs": 426,
+  "n_confirmed_pairs": 350,
+  "n_confirmed_cross_class_pairs": 0,
+  "pair_count_by_hamming_0_to_6": {
+    "0": 287,
+    "2": 139,
+    "4": 1431,
+    "6": 14440
+  },
+  "n_kept": 20899,
+  "n_removed": 266,
+  "n_cross_class_files_removed": 0
+}

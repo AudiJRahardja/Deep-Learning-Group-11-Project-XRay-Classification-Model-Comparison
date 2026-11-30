@@ -1,0 +1,23 @@
+{
+  "run": "e3",
+  "split": "val",
+  "model": "mobilenet_v2",
+  "variant": "lungs_removed",
+  "loss": "weighted_ce",
+  "n_val": 3135,
+  "accuracy": 0.9250398724082934,
+  "macro_f1": 0.9381068956946498,
+  "n_params": 2228996,
+  "train_time_s": 306.86423349380493,
+  "epochs_run": 10,
+  "best_epoch": 8,
+  "early_stopped": false,
+  "checkpoint_epoch": 8,
+  "inference_ms_per_image_median": 8.225799998399452,
+  "inference_ms_per_image_mean": 8.7679410002238,
+  "inference_setup": "NVIDIA GeForce RTX 2060, batch 1, AMP=True, GPU preprocessing + forward, median of 100",
+  "overfit_gap_best_epoch": {
+    "train_macro_f1": 0.9247505047973262,
+    "val_macro_f1": 0.9381068956946498
+  }
+}

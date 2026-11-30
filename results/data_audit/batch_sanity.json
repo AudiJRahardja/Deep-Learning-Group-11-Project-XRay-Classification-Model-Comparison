@@ -1,0 +1,20 @@
+{
+  "batch_shape": [
+    32,
+    3,
+    224,
+    224
+  ],
+  "dtype": "torch.float32",
+  "min": -2.1179039478302,
+  "max": 2.640000104904175,
+  "mean": 0.04077502712607384,
+  "std": 1.2183104753494263,
+  "labels_in_batch": {
+    "COVID": 5,
+    "Lung_Opacity": 12,
+    "Normal": 14,
+    "Viral Pneumonia": 1
+  },
+  "channels_identical": true
+}

@@ -1,0 +1,8 @@
+id: e6
+model: mobilenet_v2
+pretrained: true
+variant: lungs_only
+loss: weighted_ce
+freeze_epochs: 2
+head_lr: 1.0e-3
+lr: 1.0e-4

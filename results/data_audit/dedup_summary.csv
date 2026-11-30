@@ -1,0 +1,5 @@
+cls,original,in_dup_clusters,removed,kept
+COVID,3616,454,258,3358
+Lung_Opacity,6012,0,0,6012
+Normal,10192,2,1,10191
+Viral Pneumonia,1345,14,7,1338

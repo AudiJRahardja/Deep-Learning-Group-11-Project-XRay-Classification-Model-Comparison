@@ -1,0 +1,6 @@
+cls,size,mode,mask_size,count
+COVID,299x299,L,256x256,3616
+Lung_Opacity,299x299,L,256x256,6012
+Normal,299x299,L,256x256,10192
+Viral Pneumonia,299x299,L,256x256,1205
+Viral Pneumonia,299x299,RGB,256x256,140

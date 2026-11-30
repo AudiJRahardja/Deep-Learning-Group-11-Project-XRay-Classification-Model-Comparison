@@ -1,0 +1,40 @@
+{
+  "model": "baseline_cnn",
+  "pretrained": false,
+  "variant": "full",
+  "loss": "weighted_ce",
+  "epochs": 10,
+  "patience": 3,
+  "batch_size": 32,
+  "img_size": 224,
+  "weight_decay": 0.0001,
+  "lr": 0.001,
+  "head_lr": 0.001,
+  "freeze_epochs": 0,
+  "num_workers": 4,
+  "seed": 42,
+  "amp": true,
+  "data_root": "data",
+  "splits_dir": "splits",
+  "id": "baseline",
+  "run_id": "baseline",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2060",
+  "torch": "2.11.0+cu128",
+  "n_params": 389924,
+  "class_weights": {
+    "COVID": 0.9099444150924683,
+    "Lung_Opacity": 0.5081676244735718,
+    "Normal": 0.2997434139251709,
+    "Viral Pneumonia": 2.282144546508789
+  },
+  "train_counts": {
+    "COVID": 2350.0,
+    "Lung_Opacity": 4208.0,
+    "Normal": 7134.0,
+    "Viral Pneumonia": 937.0
+  },
+  "train_size": 14629,
+  "val_size": 3135,
+  "smoke": false
+}

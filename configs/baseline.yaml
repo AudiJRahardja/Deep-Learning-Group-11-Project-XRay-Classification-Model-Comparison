@@ -1,0 +1,6 @@
+id: baseline
+model: baseline_cnn
+pretrained: false
+variant: full
+loss: weighted_ce
+lr: 1.0e-3

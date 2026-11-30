@@ -1,0 +1,8 @@
+{
+  "train_time_s": 306.86423349380493,
+  "epochs_run": 10,
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.9381068956946498,
+  "early_stopped": false,
+  "max_epochs": 10
+}

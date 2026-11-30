@@ -1,0 +1,6 @@
+class,train,val,test,total
+COVID,2350,504,504,3358
+Lung_Opacity,4208,902,902,6012
+Normal,7134,1528,1529,10191
+Viral Pneumonia,937,201,200,1338
+Total,14629,3135,3135,20899
