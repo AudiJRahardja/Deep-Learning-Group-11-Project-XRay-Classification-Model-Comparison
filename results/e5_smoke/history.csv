@@ -1,0 +1,2 @@
+epoch,phase,lr_start,train_loss,train_acc,train_macro_f1,val_loss,val_acc,val_macro_f1,epoch_time_s
+1,head_only,0.001,1.1586117178201676,0.5578125,0.4751286204297084,0.9116929352283478,0.6359375,0.3005730858389929,109.68410325050354
